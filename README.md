@@ -38,10 +38,4 @@ avec un accent particulier sur :
 
 ---
 
-## 🗂 Organisation du dépôt
-```text
-src/        → Implémentations Python
-notebooks/  → Expériences et visualisations
-figures/    → Graphiques générés
-rapport/    → Rapport académique complet (PDF)
-tests/      → Tests de validation
+
