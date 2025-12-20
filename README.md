@@ -29,7 +29,7 @@ avec un accent particulier sur :
 
 ---
 
-##  Expériences numériques
+##  Tests numériques
 - Tests sur les matrices de Hilbert
 - Normes étudiées :
   - ‖H − QR‖
